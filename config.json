@@ -1,0 +1,82 @@
+{
+  "browsers": [
+    {
+      "name": "Google Chrome",
+      "command": "/usr/bin/google-chrome-stable %U",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Firefox",
+      "command": "env BAMF_DESKTOP_FILE_HINT=/var/lib/snapd/desktop/applications/firefox_firefox.desktop /snap/bin/firefox %u",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Brave Web Browser (nightly)",
+      "command": "/usr/bin/brave-browser-nightly %U",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Brave Web Browser",
+      "command": "/usr/bin/brave-browser-stable %U",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Brave Web Browser (beta)",
+      "command": "/usr/bin/brave-browser-beta %U",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Google Chrome (canary)",
+      "command": "/usr/bin/google-chrome-canary %U",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Firefox Developer Edition",
+      "command": "/usr/local/bin/firefox-developer %u",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Google Chrome (beta)",
+      "command": "/usr/bin/google-chrome-beta %U",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Firefox Nightly",
+      "command": "/usr/local/bin/firefox-nightly %u",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Google Chrome (unstable)",
+      "command": "/usr/bin/google-chrome-unstable %U",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    },
+    {
+      "name": "Firefox Beta",
+      "command": "/usr/local/bin/firefox-beta %u",
+      "hidden": false,
+      "source": "auto",
+      "matches": null
+    }
+  ],
+  "ui": {}
+}
